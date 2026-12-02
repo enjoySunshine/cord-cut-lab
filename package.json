@@ -1,0 +1,19 @@
+{
+  "name": "cord-cut-lab",
+  "version": "7.5.1",
+  "description": "Cord cut layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/bbox": "7.5.1",
+    "@turf/geojson-rbush": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/line-intersect": "7.5.1",
+    "@turf/line-segment": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "@turf/nearest-point-on-line": "7.5.1",
+    "@turf/truncate": "7.5.1"
+  }
+}
